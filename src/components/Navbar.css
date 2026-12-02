@@ -1,0 +1,335 @@
+
+/* =========================================
+   ERGIBAYE HABESHA - PREMIUM NAVBAR
+========================================= */
+
+/* NAVBAR WRAPPER */
+.navbar-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 0;
+  z-index: 1000;
+}
+
+/* MAIN NAVBAR */
+.navbar {
+  width: 100%;
+  max-width: 100%;
+  min-height: 85px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 6%;
+
+  background: rgba(24, 59, 43, 0.97);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(214, 177, 109, 0.3);
+
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.4s ease;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #d6b16d;
+  padding: 3px;
+  background: white;
+  transition: all 0.4s ease;
+}
+
+.logo:hover img {
+  transform: rotate(-8deg) scale(1.08);
+  box-shadow: 0 0 20px rgba(214, 177, 109, 0.4);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.3;
+}
+
+.logo-text strong {
+  color: #d6b16d;
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+/* =========================================
+   NAVIGATION LINKS
+========================================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  position: relative;
+  display: inline-block;
+
+  color: #f5f5f0;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+
+  padding: 12px 0;
+
+  transition: all 0.35s ease;
+}
+
+/* GOLD UNDERLINE ANIMATION */
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 3px;
+
+  width: 0;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    #b18a45,
+    #f0d49b
+  );
+
+  border-radius: 10px;
+  transition: width 0.35s ease;
+}
+
+.nav-links li a:hover {
+  color: #d6b16d;
+  transform: translateY(-2px);
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+
+  width: 42px;
+  height: 42px;
+
+  background: transparent;
+  border: 1px solid rgba(214, 177, 109, 0.35);
+  border-radius: 8px;
+
+  cursor: pointer;
+  padding: 8px;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 100%;
+  height: 2px;
+
+  background: #d6b16d;
+  border-radius: 5px;
+
+  transition: all 0.35s ease;
+}
+
+/* HAMBURGER ANIMATION */
+
+.menu-toggle.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .navbar {
+    padding: 15px 4%;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links li a {
+    font-size: 13px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+  .navbar {
+    min-height: 75px;
+    padding: 10px 5%;
+  }
+
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .logo-text {
+    font-size: 16px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+
+    background: rgba(16, 42, 30, 0.99);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-bottom: 1px solid rgba(214, 177, 109, 0.3);
+
+    padding: 12px 0;
+
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-12px);
+
+    transition: all 0.35s ease;
+  }
+
+  .nav-links.show {
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links li a {
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 15px;
+  }
+
+  .nav-links li a::after {
+    display: none;
+  }
+
+  .nav-links li a:hover {
+    background: rgba(214, 177, 109, 0.1);
+    color: #d6b16d;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 480px) {
+  .navbar {
+    min-height: 70px;
+    padding: 10px 4%;
+  }
+
+  .logo {
+    gap: 9px;
+  }
+
+  .logo img {
+    width: 43px;
+    height: 43px;
+  }
+
+  .logo-text {
+    font-size: 14px;
+  }
+
+  .logo-text strong {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .menu-toggle {
+    width: 39px;
+    height: 39px;
+  }
+}
+
+/* =========================================
+   SECTION SCROLL OFFSET
+========================================= */
+
+#home,
+#about,
+#services,
+#destinations,
+#packages,
+#contact {
+  scroll-margin-top: 95px;
+}

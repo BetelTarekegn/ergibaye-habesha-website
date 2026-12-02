@@ -1,0 +1,554 @@
+/* ================================
+   DESTINATIONS SECTION
+================================ */
+
+.destinations-section {
+    padding: 100px 6%;
+    background: #f8f8f3;
+    color: #183b2b;
+}
+
+.destinations-container {
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.destinations-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.destinations-subtitle {
+    display: inline-block;
+    color: #b18a45;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.destinations-heading h2 {
+    font-size: clamp(30px, 5vw, 46px);
+    font-weight: 800;
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.destinations-heading h2 span {
+    color: #b18a45;
+}
+
+.destinations-heading p {
+    color: #68756d;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Search */
+
+.destinations-search {
+    position: relative;
+    max-width: 520px;
+    margin: 0 auto 30px;
+}
+
+.destinations-search input {
+    width: 100%;
+    padding: 15px 48px 15px 20px;
+    border: 1px solid #dce3dc;
+    border-radius: 30px;
+    background: #fff;
+    outline: none;
+    font-size: 14px;
+    color: #183b2b;
+    transition: 0.3s;
+}
+
+.destinations-search input:focus {
+    border-color: #b18a45;
+    box-shadow: 0 0 0 3px rgba(177, 138, 69, 0.12);
+}
+
+.search-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 25px;
+    color: #b18a45;
+}
+
+/* Filters */
+
+.destination-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.destination-filters button {
+    border: 1px solid #dce3dc;
+    background: #fff;
+    color: #42594b;
+    padding: 10px 17px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.destination-filters button:hover,
+.destination-filters button.active {
+    background: #183b2b;
+    color: #fff;
+    border-color: #183b2b;
+}
+
+/* Results */
+
+.destination-results {
+    margin-bottom: 20px;
+    color: #778279;
+    font-size: 14px;
+}
+
+.destination-results strong {
+    color: #b18a45;
+}
+
+/* Destination Grid */
+
+.destinations-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Cards */
+
+.destination-card {
+    background: #fff;
+    border-radius: 13px;
+    overflow: hidden;
+    border: 1px solid #e8ece7;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(24, 59, 43, 0.12);
+}
+
+.destination-image-wrapper {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+}
+
+.destination-image-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top,
+            rgba(10, 30, 20, 0.65),
+            transparent 65%);
+}
+
+.destination-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.destination-card:hover .destination-image {
+    transform: scale(1.07);
+}
+
+.destination-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 1;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    background: rgba(24, 59, 43, 0.8);
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+.destination-category {
+    position: absolute;
+    bottom: 17px;
+    left: 17px;
+    z-index: 1;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Card Content */
+
+.destination-content {
+    padding: 23px;
+}
+
+.destination-content h3 {
+    font-size: 21px;
+    color: #183b2b;
+    margin-bottom: 12px;
+}
+
+.destination-location {
+    color: #b18a45;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.destination-description {
+    color: #737d75;
+    font-size: 14px;
+    line-height: 1.8;
+    min-height: 75px;
+    margin-bottom: 18px;
+}
+
+/* Explore Button */
+
+.destination-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    color: #183b2b;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.destination-explore span {
+    color: #b18a45;
+    font-size: 20px;
+    transition: transform 0.3s;
+}
+
+.destination-explore:hover {
+    color: #b18a45;
+}
+
+.destination-explore:hover span {
+    transform: translateX(5px);
+}
+
+/* Empty State */
+
+.destination-empty {
+    text-align: center;
+    padding: 55px 20px;
+    background: #fff;
+    border-radius: 12px;
+}
+
+.destination-empty h3 {
+    margin-bottom: 10px;
+}
+
+.destination-empty p {
+    color: #737d75;
+    margin-bottom: 20px;
+}
+
+.destination-empty button {
+    border: none;
+    background: #183b2b;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Customized Destination Banner */
+
+.custom-destination-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 65px;
+    padding: 40px;
+    background: #183b2b;
+    color: #fff;
+    border-radius: 15px;
+}
+
+.custom-destination-banner>div {
+    max-width: 700px;
+}
+
+.custom-destination-banner span:first-child {
+    color: #d7b46b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.custom-destination-banner h3 {
+    font-size: 25px;
+    margin: 12px 0;
+}
+
+.custom-destination-banner p {
+    color: #d4ded6;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.custom-destination-button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 23px;
+    background: #b18a45;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.custom-destination-button:hover {
+    background: #c49b52;
+    transform: translateY(-3px);
+}
+
+/* ================================
+   DESTINATION MODAL
+================================ */
+
+.destination-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(8, 24, 16, 0.78);
+    backdrop-filter: blur(5px);
+}
+
+.destination-modal {
+    position: relative;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    width: 100%;
+    max-width: 900px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: #fff;
+    border-radius: 15px;
+    animation: destinationModalOpen 0.3s ease;
+}
+
+@keyframes destinationModalOpen {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.destination-modal-image {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+}
+
+.destination-modal-content {
+    padding: 35px;
+}
+
+.destination-modal-content>span {
+    color: #b18a45;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.destination-modal-content h2 {
+    margin: 12px 0;
+    color: #183b2b;
+    font-size: 28px;
+}
+
+.destination-modal-content>p:not(.destination-location) {
+    color: #737d75;
+    line-height: 1.8;
+    font-size: 14px;
+    margin: 20px 0;
+}
+
+.destination-modal-content h3 {
+    font-size: 16px;
+    color: #183b2b;
+    margin: 22px 0 13px;
+}
+
+.destination-place-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.destination-place-list span {
+    padding: 8px 12px;
+    border-radius: 20px;
+    background: #f1f4ee;
+    color: #375643;
+    font-size: 12px;
+}
+
+.destination-modal-content ul {
+    padding-left: 20px;
+}
+
+.destination-modal-content li {
+    color: #68756d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+.destination-modal-close {
+    position: absolute;
+    z-index: 2;
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    color: #183b2b;
+    font-size: 26px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.destination-modal-cta {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 20px;
+    border-radius: 25px;
+    background: #183b2b;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.destination-modal-cta:hover {
+    background: #b18a45;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1000px) {
+    .destinations-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .destinations-section {
+        padding: 75px 5%;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-image-wrapper {
+        height: 240px;
+    }
+
+    .custom-destination-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 28px;
+    }
+
+    .destination-modal {
+        display: block;
+    }
+
+    .destination-modal-image {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .destination-modal-content {
+        padding: 25px;
+    }
+
+    .destination-modal-content h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 420px) {
+    .destination-filters {
+        gap: 7px;
+    }
+
+    .destination-filters button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .destination-content {
+        padding: 19px;
+    }
+
+    .custom-destination-banner h3 {
+        font-size: 21px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .destination-card,
+    .destination-image,
+    .destination-explore span,
+    .custom-destination-button {
+        transition: none;
+    }
+
+    .destination-modal {
+        animation: none;
+    }
+}

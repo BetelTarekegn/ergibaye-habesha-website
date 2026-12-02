@@ -1,0 +1,270 @@
+
+/* ABOUT PAGE */
+
+.about-page {
+  background: #f8f8f3;
+  color: #193b2b;
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+.about-container {
+  width: 86%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-label {
+  display: inline-block;
+  color: #b18a45;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  margin-bottom: 18px;
+}
+
+.about-page h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.about-page h2 span {
+  color: #b18a45;
+}
+
+/* INTRODUCTION */
+
+.about-heading {
+  max-width: 780px;
+  margin: 0 auto 85px;
+  text-align: center;
+}
+
+.about-heading h2 {
+  margin-bottom: 20px;
+}
+
+.about-heading p {
+  color: #68766c;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* FOUNDER */
+
+.about-founder {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 75px;
+  margin-bottom: 100px;
+}
+
+.founder-card {
+  position: relative;
+  padding: 40px 35px;
+  min-height: 340px;
+  background: linear-gradient(145deg, #214a35, #102d20);
+  color: white;
+  border-radius: 8px;
+  box-shadow: 14px 14px 0 #e8dfca;
+  overflow: hidden;
+}
+
+.founder-card::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  right: -110px;
+  bottom: -120px;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 50%;
+}
+
+.founder-monogram {
+  width: 68px;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #b18a45;
+  color: white;
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 30px;
+}
+
+.founder-card-label {
+  display: block;
+  color: #e5c78e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.founder-card h3 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.founder-card p {
+  color: #d4dfd5;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.founder-card-line {
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 25px 0;
+}
+
+.founder-location {
+  color: #e5c78e;
+  font-size: 13px;
+}
+
+.founder-description p {
+  color: #68766c;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.founder-description h2 {
+  margin-bottom: 22px;
+}
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 15px;
+  padding: 14px 24px;
+  background: #193b2b;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.about-button:hover {
+  background: #b18a45;
+  transform: translateY(-4px);
+}
+
+/* PHILOSOPHY */
+
+.about-philosophy {
+  position: relative;
+  padding: 75px 12%;
+  margin-bottom: 90px;
+  text-align: center;
+  background: #193b2b;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.about-philosophy::before,
+.about-philosophy::after {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 50%;
+}
+
+.about-philosophy::before {
+  top: -110px;
+  left: -100px;
+}
+
+.about-philosophy::after {
+  bottom: -120px;
+  right: -100px;
+}
+
+.about-philosophy h2 {
+  position: relative;
+  z-index: 1;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.about-philosophy p {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #d4dfd5;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* PURPOSE */
+
+.about-purpose {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.about-purpose p {
+  color: #68766c;
+  font-size: 16px;
+  line-height: 2;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .about-container {
+    width: 90%;
+  }
+
+  .about-founder,
+  .about-purpose {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-page {
+    padding: 75px 0;
+  }
+
+  .about-container {
+    width: 88%;
+  }
+
+  .about-heading {
+    margin-bottom: 60px;
+  }
+
+  .about-founder,
+  .about-purpose {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-founder {
+    margin-bottom: 75px;
+  }
+
+  .founder-card {
+    padding: 32px 25px;
+  }
+
+  .about-philosophy {
+    padding: 60px 25px;
+    margin-bottom: 70px;
+  }
+}
